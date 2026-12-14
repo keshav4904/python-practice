@@ -1,0 +1,67 @@
+**CREATING ARRAY**
+
+from numpy import *
+my_array1=array('i',[1,2,3,4,5]) # method 1
+my_array2=np.array([1,2,3,4,5]) # method 2
+
+# array([elements],datatype (auto allote but if we want explicit conversion))
+arr1=array([3,4,5,6],float)
+
+# linespace(start,end,number of element=50 by default)
+arr2=linspace(0,10,5)
+
+# arange(start,end,steps)
+arr3=arange(0,5,1)
+
+# logspace(start,end,number of elements=50,base=10) it first splits the elements equal spaced then returns the array of 10 raised to power those elemnents
+arr4=logspace(0,5,5)
+
+# zeros(number of elements u want,dtype=float by default)
+arr5=zeros(5,int)
+
+# ones()
+arr6=ones(5)
+** ACCESSING ELEMENTS
+
+# Accessing indivisual elements throung index
+def access_ele(arr,idx):
+    if(idx>=len(arr)):
+        print("Array index out of range")
+    else:
+        print(f"Element at index {idx} is {arr[idx]}")
+
+access_ele(my_array2,3)
+
+**ADDING ELEMENTS**
+
+# Append any value using append() method
+my_array1.append(6)
+
+# Insert any value using insert() method
+my_array1.insert(2,7) # Time complexity is O(n)
+
+# extend() method is used to add multiple values to the array
+my_array=array('i')
+my_array.extend(my_array1) # Time complexity is O(n)
+print(my_array)
+
+# Add items from list to array using fromList() method
+my_list=[7,5,3]
+my_array.fromlist(my_list)
+print(my_array)
+
+# Append a string to character array using fromstring() method
+char_array=array('u','hello')
+print(char_array)
+
+** REMOVING ELEMENTS
+
+# remove element using remove(element) method
+my_array.remove(2)
+print(my_array)
+
+# remove last element using pop() method
+my_array.pop()
+
+
+
