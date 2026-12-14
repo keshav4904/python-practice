@@ -1,4 +1,3 @@
-# python-practice
-My python programming practice for gsoc preparation
+# DSA
+preparing dsa with python 
 
-Author - keshav kumar
